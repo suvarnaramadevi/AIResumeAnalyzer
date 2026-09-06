@@ -1,0 +1,12 @@
+python
+sql
+machine learning
+html
+css
+aws
+data science
+pandas
+numpy
+power bi
+tableau
+tensorflow
